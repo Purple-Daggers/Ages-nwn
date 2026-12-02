@@ -102,7 +102,7 @@
   },
   "Cost": {
     "type": "dword",
-    "value": 5389
+    "value": 100
   },
   "Cursed": {
     "type": "byte",
@@ -118,7 +118,7 @@
   },
   "Identified": {
     "type": "byte",
-    "value": 0
+    "value": 1
   },
   "Leather1Color": {
     "type": "byte",
@@ -152,39 +152,7 @@
   },
   "PropertiesList": {
     "type": "list",
-    "value": [
-      {
-        "__struct_id": 0,
-        "ChanceAppear": {
-          "type": "byte",
-          "value": 100
-        },
-        "CostTable": {
-          "type": "byte",
-          "value": 5
-        },
-        "CostValue": {
-          "type": "word",
-          "value": 2
-        },
-        "Param1": {
-          "type": "byte",
-          "value": 255
-        },
-        "Param1Value": {
-          "type": "byte",
-          "value": 0
-        },
-        "PropertyName": {
-          "type": "word",
-          "value": 20
-        },
-        "Subtype": {
-          "type": "word",
-          "value": 2
-        }
-      }
-    ]
+    "value": []
   },
   "StackSize": {
     "type": "word",
